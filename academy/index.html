@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b32">
+
+<title>SIKA STUDIO PRO ACADEMY | Apprendre et évoluer</title>
+
+<meta name="description" content="Découvrez SIKA STUDIO PRO ACADEMY : des parcours de formation pratiques en intelligence artificielle, vente, marketing digital, création web et freelancing.">
+
+<style>
+:root {
+  --navy: #101b32;
+  --navy2: #1b2c49;
+  --gold: #d9ad58;
+  --goldlight: #f5dfb0;
+  --white: #ffffff;
+  --light: #f4f6fa;
+  --text: #29354a;
+  --muted: #6b778c;
+  --green: #16845c;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  line-height: 1.7;
+  background: var(--white);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font: inherit;
+}
+
+.container {
+  width: min(1150px, 92%);
+  margin: auto;
+}
+
+/* NAVIGATION */
+
+header {
+  background: var(--navy);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 3px 15px #0002;
+}
+
+.navbar {
+  min-height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: .5px;
+}
+
+.logo span {
+  color: var(--gold);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  list-style: none;
+  font-size: 14px;
+}
+
+.nav-links a:hover {
+  color: var(--gold);
+}
+
+.menu-btn {
+  display: none;
+  border: 1px solid #ffffff55;
+  color: white;
+  background: transparent;
+  padding: 7px 12px;
+  border-radius: 7px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* BOUTONS */
+
+.btn {
+  display: inline-block;
+  padding: 12px 21px;
+  border-radius: 7px;
+  font-weight: 700;
+  transition: .2s;
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+.btn-gold:hover {
+  background: var(--goldlight);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  border: 1px solid var(--gold);
+  color: white;
+}
+
+.btn-outline:hover {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+/* HERO */
+
+.hero {
+  background: linear-gradient(125deg, #101b32, #253d60);
+  color: white;
+  padding: 90px 0;
+}
+
+.hero-content {
+  max-width: 850px;
+}
+
+.eyebrow {
+  display: inline-block;
+  color: var(--goldlight);
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.hero h1 {
+  font-size: clamp(34px, 5vw, 57px);
+  line-height: 1.15;
+  margin-bottom: 22px;
+}
+
+.hero h1 span {
+  color: var(--gold);
+}
+
+.hero p {
+  font-size: 17px;
+  color: #e0e6f0;
+  max-width: 720px;
+  margin-bottom: 28px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+}
+
+/* SECTIONS */
+
+section {
+  padding: 75px 0;
+}
+
+.section-title {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 40px;
+}
+
+.section-title h2 {
+  color: var(--navy);
+  font-size: clamp(27px, 4vw, 37px);
+  margin-bottom: 12px;
+}
+
+.section-title p {
+  color: var(--muted);
+}
+
+.light-section {
+  background: var(--light);
+}
+
+/* PRESENTATION */
+
+.intro-grid {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 25px;
+}
+
+.intro-card {
+  background: white;
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 5px 25px #101b3210;
+}
+
+.intro-card h3 {
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+
+.intro-card p {
+  color: var(--muted);
+}
+
+.values {
+  border-left: 4px solid var(--gold);
+}
+
+/* CATALOGUE */
+
+.catalogue-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.catalogue-header h2 {
+  color: var(--navy);
+  font-size: 27px;
+}
+
+.search-box {
+  width: min(100%, 320px);
+  padding: 12px 15px;
+  border: 1px solid #dce1e9;
+  border-radius: 7px;
+  font-size: 15px;
+  outline-color: var(--gold);
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-bottom: 28px;
+}
+
+.filter-btn {
+  border: 1px solid #d9dee8;
+  background: white;
+  padding: 9px 15px;
+  border-radius: 25px;
+  cursor: pointer;
+  color: var(--text);
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background: var(--navy);
+  color: white;
+  border-color: var(--navy);
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.course-card {
+  background: white;
+  border: 1px solid #e8ebf1;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px #101b320b;
+  transition: .25s;
+}
+
+.course-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px #101b3218;
+}
+
+.course-top {
+  background: var(--navy);
+  color: white;
+  padding: 24px;
+}
+
+.course-icon {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.course-top small {
+  color: var(--goldlight);
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.course-top h3 {
+  font-size: 21px;
+  margin-top: 8px;
+  line-height: 1.3;
+}
+
+.course-body {
+  padding: 22px;
+}
+
+.course-body p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 17px;
+}
+
+.course-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 18px;
+}
+
+.tag {
+  font-size: 12px;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: #eef1f6;
+  color: var(--navy);
+  font-weight: bold;
+}
+
+.status {
+  display: inline-block;
+  background: #fff3d9;
+  color: #815914;
+  border-radius: 5px;
+  padding: 6px 10px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.course-details {
+  border-top: 1px solid #edf0f4;
+  padding-top: 14px;
+  margin-top: 8px;
+}
+
+.course-details summary {
+  color: var(--navy);
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.course-details ul {
+  padding-left: 20px;
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.course-details li {
+  margin-bottom: 5px;
+}
+
+/* METHODE */
+
+.method-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.method-card {
+  background: white;
+  padding: 24px;
+  border-radius: 10px;
+  border-top: 4px solid var(--gold);
+}
+
+.method-number {
+  color: var(--gold);
+  font-size: 29px;
+  font-weight: bold;
+}
+
+.method-card h3 {
+  color: var(--navy);
+  margin: 8px 0;
+}
+
+.method-card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* ENGAGEMENT */
+
+.engagement {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+}
+
+.engagement h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.engagement p {
+  max-width: 750px;
+  margin: auto auto 24px;
+  color: #dce3ee;
+}
+
+/* FOOTER */
+
+footer {
+  background: #0a1426;
+  color: white;
+  padding: 40px 0 20px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+footer h3 {
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+
+footer p,
+footer a {
+  color: #c5cedc;
+  font-size: 14px;
+}
+
+footer li {
+  list-style: none;
+  margin-bottom: 7px;
+}
+
+footer a:hover {
+  color: var(--gold);
+}
+
+.copyright {
+  border-top: 1px solid #ffffff20;
+  padding-top: 18px;
+  text-align: center;
+  font-size: 13px;
+  color: #aeb8c8;
+}
+
+/* MOBILE */
+
+@media(max-width:850px) {
+  .course-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .method-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width:650px) {
+  .menu-btn {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 75px;
+    left: 0;
+    width: 100%;
+    background: var(--navy);
+    padding: 20px 5%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .hero {
+    padding: 65px 0;
+  }
+
+  .intro-grid,
+  .course-grid,
+  .method-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  section {
+    padding: 55px 0;
+  }
+
+  .catalogue-header {
+    align-items: stretch;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container navbar">
+
+    <a href="../index.html" class="logo">
+      SIKA STUDIO <span>PRO</span>
+    </a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Ouvrir le menu">
+      ☰
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html">Accueil</a></li>
+      <li><a href="#presentation">L'Académie</a></li>
+      <li><a href="#formations">Formations</a></li>
+      <li><a href="#methode">Notre méthode</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero">
+  <div class="container hero-content">
+
+    <span class="eyebrow">SIKA STUDIO PRO ACADEMY</span>
+
+    <h1>
+      Apprenez aujourd'hui.<br>
+      <span>Construisez votre avenir.</span>
+    </h1>
+
+    <p>
+      Développez des compétences concrètes, maîtrisez les outils
+      numériques, explorez de nouvelles possibilités professionnelles
+      et transformez progressivement vos connaissances en réalisations.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#formations" class="btn btn-gold">
+        Découvrir les formations
+      </a>
+
+      <a href="#methode" class="btn btn-outline">
+        Notre méthode pédagogique
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- PRESENTATION -->
+
+<section id="presentation">
+  <div class="container">
+
+    <div class="section-title">
+      <span class="eyebrow" style="color:#9b752e">NOTRE ACADÉMIE</span>
+      <h2>La connaissance doit conduire à l'action</h2>
+      <p>
+        Notre ambition est de rendre les compétences utiles plus
+        accessibles aux apprenants du Bénin, d'Afrique francophone
+        et d'ailleurs.
+      </p>
+    </div>
+
+    <div class="intro-grid">
+
+      <article class="intro-card">
+        <h3>Notre mission</h3>
+        <p>
+          SIKA STUDIO PRO ACADEMY a pour mission de proposer des
+          parcours d'apprentissage structurés, progressifs et
+          orientés vers la pratique.
+          <br><br>
+          Nous souhaitons accompagner les débutants, les professionnels,
+          les entrepreneurs et les personnes qui veulent développer
+          leur autonomie grâce aux compétences.
+        </p>
+      </article>
+
+      <article class="intro-card values">
+        <h3>Notre philosophie</h3>
+        <p>
+          Apprendre ne consiste pas seulement à accumuler des informations.
+          Il faut comprendre, expérimenter, pratiquer, corriger ses erreurs
+          et savoir appliquer ses connaissances dans des situations réelles.
+          <br><br>
+          <strong>Apprendre. Entreprendre. Innover. Évoluer.</strong>
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- FORMATIONS -->
+
+<section id="formations" class="light-section">
+  <div class="container">
+
+    <div class="section-title">
+      <span class="eyebrow" style="color:#9b752e">CATALOGUE PÉDAGOGIQUE</span>
+      <h2>Explorez nos domaines de formation</h2>
+      <p>
+        Découvrez les parcours que nous préparons pour développer
+        vos compétences personnelles et professionnelles.
+      </p>
+    </div>
+
+    <div class="catalogue-header">
+      <h2>Nos formations</h2>
+
+      <input
+        type="search"
+        id="courseSearch"
+        class="search-box"
+        placeholder="Rechercher une formation..."
+        aria-label="Rechercher une formation"
+      >
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">Toutes</button>
+      <button class="filter-btn" data-filter="vente">Vente</button>
+      <button class="filter-btn" data-filter="ia">Intelligence artificielle</button>
+      <button class="filter-btn" data-filter="marketing">Marketing digital</button>
+      <button class="filter-btn" data-filter="web">Technologie</button>
+      <button class="filter-btn" data-filter="freelance">Freelancing</button>
+    </div>
+
+    <div class="course-grid" id="courseGrid">
+
+      <!-- FORMATION 1 -->
+
+      <article class="course-card" data-category="vente">
+        <div class="course-top">
+          <div class="course-icon">🤝</div>
+          <small>Commerce et vente</small>
+          <h3>Closing professionnel</h3>
+        </div>
+
+        <div class="course-body">
+          <div class="course-info">
+            <span class="tag">Débutant à intermédiaire</span>
+            <span class="tag">Pratique</span>
+          </div>
+
+          <p>
+            Apprenez à comprendre les besoins des prospects,
+            conduire une conversation commerciale et accompagner
+            une décision d'achat de manière professionnelle.
+          </p>
+
+          <span class="status">Formation en préparation</span>
+
+          <details class="course-details">
+            <summary>Découvrir le programme</summary>
+            <ul>
+              <li>Comprendre le métier de closer.</li>
+              <li>Psychologie du client et écoute active.</li>
+              <li>Qualification des prospects.</li>
+              <li>Présentation d'une offre.</li>
+              <li>Traitement des objections.</li>
+              <li>Négociation et conclusion de vente.</li>
+              <li>Simulations et cas pratiques.</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+
+      <!-- FORMATION 2 -->
+
+      <article class="course-card" data-category="ia">
+        <div class="course-top">
+          <div class="course-icon">🤖</div>
+          <small>Intelligence artificielle</small>
+          <h3>ChatGPT et intelligence artificielle</h3>
+        </div>
+
+        <div class="course-body">
+          <div class="course-info">
+            <span class="tag">Débutant</span>
+            <span class="tag">Numérique</span>
+          </div>
+
+          <p>
+            Découvrez les outils d'intelligence artificielle et
+            apprenez à les utiliser pour travailler, apprendre,
+            organiser vos idées et développer vos projets.
+          </p>
+
+          <span class="status">Formation en préparation</span>
+
+          <details class="course-details">
+            <summary>Découvrir le programme</summary>
+            <ul>
+              <li>Comprendre l'intelligence artificielle.</li>
+              <li>Découvrir ChatGPT et ses possibilités.</li>
+              <li>Apprendre à rédiger des prompts.</li>
+              <li>Produire des documents professionnels.</li>
+              <li>Utiliser l'IA pour apprendre et travailler.</li>
+              <li>Vérifier les informations générées.</li>
+              <li>Éthique et limites de l'IA.</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+
+      <!-- FORMATION 3 -->
+
+      <article class="course-card" data-category="marketing">
+        <div class="course-top">
+          <div class="course-icon">📱</div>
+          <small>Communication numérique</small>
+          <h3>Marketing digital et Community Management</h3>
+        </div>
+
+        <div class="course-body">
+          <div class="course-info">
+            <span class="tag">Débutant</span>
+            <span class="tag">Entrepreneuriat</span>
+          </div>
+
+          <p>
+            Apprenez à développer une présence numérique,
+            créer du contenu pertinent et organiser la
+            communication d'une activité.
+          </p>
+
+          <span class="status">Formation en préparation</span>
+
+          <details class="course-details">
+            <summary>Découvrir le programme</summary>
+            <ul>
+              <li>Les fondamentaux du marketing digital.</li>
+              <li>Comprendre les réseaux sociaux.</li>
+              <li>Définir une stratégie de communication.</li>
+              <li>Créer un calendrier éditorial.</li>
+              <li>Concevoir des publications efficaces.</li>
+              <li>Gérer une communauté.</li>
+              <li>Analyser les résultats.</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+
+      <!-- FORMATION 4 -->
+
+      <article class="course-card" data-category="web">
+        <div class="course-top">
+          <div class="course-icon">💻</div>
+          <small>Technologie et développement</small>
+          <h3>Création de sites web</h3>
+        </div>
+
+        <div class="course-body">
+          <div class="course-info">
+            <span class="tag">Débutant</span>
+            <span class="tag">Technologie</span>
+          </div>
+
+          <p>
+            Initiez-vous à la création de sites internet
+            et apprenez progressivement à construire
+            vos premières pages web.
+          </p>
+
+          <span class="status">Formation en préparation</span>
+
+          <details class="course-details">
+            <summary>Découvrir le programme</summary>
+            <ul>
+              <li>Comprendre le fonctionnement du web.</li>
+              <li>Découvrir HTML.</li>
+              <li>Apprendre CSS.</li>
+              <li>Créer une page responsive.</li>
+              <li>Découvrir JavaScript.</li>
+              <li>Utiliser GitHub.</li>
+              <li>Publier un premier site.</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+
+      <!-- FORMATION 5 -->
+
+      <article class="course-card" data-category="freelance">
+        <div class="course-top">
+          <div class="course-icon">🌍</div>
+          <small>Travail indépendant</small>
+          <h3>Freelancing et travail à distance</h3>
+        </div>
+
+        <div class="course-body">
+          <div class="course-info">
+            <span class="tag">Débutant</span>
+            <span class="tag">Carrière</span>
+          </div>
+
+          <p>
+            Découvrez le travail indépendant, identifiez
+            vos compétences commercialisables et apprenez
+            à préparer une offre de services.
+          </p>
+
+          <span class="status">Formation en préparation</span>
+
+          <details class="course-details">
+            <summary>Découvrir le programme</summary>
+            <ul>
+              <li>Comprendre le freelancing.</li>
+              <li>Identifier ses compétences.</li>
+              <li>Choisir ses services.</li>
+              <li>Créer un portfolio.</li>
+              <li>Présenter une offre professionnelle.</li>
+              <li>Prospecter des clients.</li>
+              <li>Organiser son travail à distance.</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+
+    </div>
+
+    <p id="noResults" style="display:none;text-align:center;margin-top:25px;">
+      Aucune formation ne correspond à votre recherche.
+    </p>
+
+  </div>
+</section>
+
+<!-- METHODE -->
+
+<section id="methode">
+  <div class="container">
+
+    <div class="section-title">
+      <span class="eyebrow" style="color:#9b752e">NOTRE APPROCHE</span>
+      <h2>Apprendre avec une méthode concrète</h2>
+      <p>
+        Nous voulons privilégier la compréhension, l'application
+        et la progression plutôt que l'accumulation de cours théoriques.
+      </p>
+    </div>
+
+    <div class="method-grid">
+
+      <article class="method-card">
+        <div class="method-number">01</div>
+        <h3>Comprendre</h3>
+        <p>
+          Découvrir les notions fondamentales avec des explications
+          progressives et des exemples accessibles.
+        </p>
+      </article>
+
+      <article class="method-card">
+        <div class="method-number">02</div>
+        <h3>Pratiquer</h3>
+        <p>
+          Réaliser des exercices et manipuler les outils
+          utilisés dans le domaine étudié.
+        </p>
+      </article>
+
+      <article class="method-card">
+        <div class="method-number">03</div>
+        <h3>Construire</h3>
+        <p>
+          Réaliser un projet pratique pour démontrer
+          les compétences acquises.
+        </p>
+      </article>
+
+      <article class="method-card">
+        <div class="method-number">04</div>
+        <h3>Progresser</h3>
+        <p>
+          Évaluer ses résultats, identifier ses difficultés
+          et améliorer progressivement ses réalisations.
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ENGAGEMENT -->
+
+<section class="engagement">
+  <div class="container">
+
+    <h2>Le savoir doit ouvrir des possibilités.</h2>
+
+    <p>
+      Notre ambition est de construire une académie qui valorise
+      les compétences, la pratique, l'autonomie et l'innovation.
+      Chaque parcours devra apporter une véritable valeur
+      pédagogique à l'apprenant.
+    </p>
+
+    <a href="../index.html" class="btn btn-gold">
+      Retour à SIKA STUDIO PRO
+    </a>
+
+  </div>
+</section>
+
+</main>
+
+<footer id="contact">
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div>
+        <h3>SIKA STUDIO PRO ACADEMY</h3>
+        <p>
+          Un espace dédié à l'apprentissage,
+          aux compétences et à l'évolution professionnelle.
+        </p>
+        <br>
+        <p>Apprendre. Entreprendre. Innover. Évoluer.</p>
+      </div>
+
+      <div>
+        <h3>Explorer</h3>
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="#presentation">Notre Académie</a></li>
+          <li><a href="#formations">Formations</a></li>
+          <li><a href="#methode">Notre méthode</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Informations</h3>
+        <ul>
+          <li><a href="../index.html">SIKA STUDIO PRO</a></li>
+          <li><a href="#formations">Catalogue pédagogique</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      © 2026 SIKA STUDIO PRO. Tous droits réservés.
+    </div>
+
+  </div>
+</footer>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", function() {
+  navLinks.classList.toggle("open");
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", function() {
+    navLinks.classList.remove("open");
+  });
+});
+
+const searchInput = document.getElementById("courseSearch");
+const filterButtons = document.querySelectorAll(".filter-btn");
+const cards = document.querySelectorAll(".course-card");
+const noResults = document.getElementById("noResults");
+
+let currentFilter = "all";
+
+function filterCourses() {
+  const search = searchInput.value.toLowerCase().trim();
+  let visible = 0;
+
+  cards.forEach(card => {
+    const category = card.dataset.category;
+    const content = card.textContent.toLowerCase();
+
+    const matchesFilter =
+      currentFilter === "all" || category === currentFilter;
+
+    const matchesSearch = content.includes(search);
+
+    if (matchesFilter && matchesSearch) {
+      card.style.display = "";
+      visible++;
+    } else {
+      card.style.display = "none";
+    }
+  });
+
+  noResults.style.display = visible === 0 ? "block" : "none";
+}
+
+filterButtons.forEach(button => {
+  button.addEventListener("click", function() {
+    filterButtons.forEach(btn => btn.classList.remove("active"));
+
+    this.classList.add("active");
+    currentFilter = this.dataset.filter;
+
+    filterCourses();
+  });
+});
+
+searchInput.addEventListener("input", filterCourses);
+</script>
+
+</body>
+</html>

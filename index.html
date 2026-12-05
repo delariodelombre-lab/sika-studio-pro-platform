@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b32">
+
+<title>SIKA STUDIO PRO | Apprendre, Entreprendre, Innover</title>
+
+<meta name="description" content="SIKA STUDIO PRO : une plateforme de formation, de compétences, d'entrepreneuriat et d'opportunités professionnelles au Bénin et en Afrique.">
+
+<style>
+:root {
+  --navy: #101b32;
+  --navy2: #192945;
+  --gold: #d9ad58;
+  --gold-light: #f4d99d;
+  --white: #ffffff;
+  --light: #f4f6fa;
+  --text: #29354a;
+  --muted: #68758a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  background: var(--white);
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: min(1150px, 92%);
+  margin: auto;
+}
+
+header {
+  background: var(--navy);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 3px 15px #0002;
+}
+
+.navbar {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  color: var(--gold);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  list-style: none;
+  font-size: 14px;
+}
+
+.nav-links a:hover {
+  color: var(--gold-light);
+}
+
+.nav-button {
+  background: var(--gold);
+  color: var(--navy);
+  padding: 11px 17px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: 0;
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.hero {
+  background: linear-gradient(125deg, #101b32, #233b60);
+  color: white;
+  padding: 100px 0 110px;
+  text-align: center;
+}
+
+.hero-label {
+  display: inline-block;
+  border: 1px solid #d9ad5870;
+  color: var(--gold-light);
+  border-radius: 30px;
+  padding: 7px 18px;
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-size: clamp(34px, 6vw, 59px);
+  line-height: 1.15;
+  max-width: 900px;
+  margin: auto;
+}
+
+.hero h1 span {
+  color: var(--gold);
+}
+
+.hero p {
+  max-width: 720px;
+  margin: 24px auto 30px;
+  color: #e1e7f0;
+  font-size: 17px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 23px;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: .2s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+.btn-outline {
+  border: 1px solid white;
+  color: white;
+}
+
+section {
+  padding: 75px 0;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+.section-title h2 {
+  color: var(--navy);
+  font-size: clamp(27px, 4vw, 38px);
+  margin-bottom: 12px;
+}
+
+.section-title p {
+  color: var(--muted);
+  max-width: 680px;
+  margin: auto;
+}
+
+.gold-line {
+  width: 55px;
+  height: 4px;
+  background: var(--gold);
+  margin: 15px auto;
+  border-radius: 5px;
+}
+
+.intro-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  align-items: center;
+}
+
+.intro-text h2 {
+  color: var(--navy);
+  font-size: 30px;
+  margin-bottom: 17px;
+}
+
+.intro-box {
+  background: var(--light);
+  padding: 30px;
+  border-left: 4px solid var(--gold);
+  border-radius: 8px;
+}
+
+.intro-box strong {
+  color: var(--navy);
+}
+
+.membership {
+  background: var(--light);
+}
+
+.price-card {
+  background: white;
+  max-width: 700px;
+  margin: auto;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 35px #101b3212;
+  text-align: center;
+  border-top: 5px solid var(--gold);
+}
+
+.price-card h3 {
+  color: var(--navy);
+  font-size: 25px;
+}
+
+.price {
+  font-size: 53px;
+  color: var(--navy);
+  font-weight: 800;
+  margin: 15px 0 0;
+}
+
+.price span {
+  color: var(--gold);
+}
+
+.duration {
+  color: var(--muted);
+  margin-bottom: 25px;
+}
+
+.benefits {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  text-align: left;
+  margin: 30px 0;
+}
+
+.benefit {
+  padding: 13px;
+  background: var(--light);
+  border-radius: 7px;
+}
+
+.benefit b {
+  color: var(--navy);
+}
+
+.note {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 20px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  padding: 27px;
+  border-radius: 10px;
+  box-shadow: 0 5px 25px #101b320c;
+  border: 1px solid #e9edf3;
+  transition: .2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--gold);
+}
+
+.icon {
+  font-size: 32px;
+  margin-bottom: 13px;
+}
+
+.card h3 {
+  color: var(--navy);
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #9a702b;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.jobs {
+  background: var(--navy);
+  color: white;
+}
+
+.jobs .section-title h2 {
+  color: white;
+}
+
+.jobs .section-title p {
+  color: #d5deeb;
+}
+
+.jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.job-box {
+  background: var(--navy2);
+  padding: 27px;
+  border-radius: 9px;
+  border: 1px solid #ffffff18;
+}
+
+.job-box h3 {
+  color: var(--gold-light);
+  margin-bottom: 10px;
+}
+
+.job-box p {
+  color: #e1e7f0;
+}
+
+.job-notice {
+  text-align: center;
+  color: #d5deeb;
+  font-size: 13px;
+  margin-top: 25px;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.step {
+  text-align: center;
+  padding: 25px;
+}
+
+.step-number {
+  background: var(--gold);
+  color: var(--navy);
+  width: 43px;
+  height: 43px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: bold;
+  margin: 0 auto 15px;
+}
+
+.step h3 {
+  color: var(--navy);
+  margin-bottom: 10px;
+}
+
+.cta {
+  background: #f4f6fa;
+  text-align: center;
+}
+
+.cta h2 {
+  color: var(--navy);
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.cta p {
+  max-width: 650px;
+  margin: 0 auto 25px;
+  color: var(--muted);
+}
+
+footer {
+  background: #0b1426;
+  color: white;
+  padding: 45px 0 20px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 35px;
+  margin-bottom: 30px;
+}
+
+footer h3, footer h4 {
+  color: var(--gold);
+  margin-bottom: 15px;
+}
+
+footer p, footer a {
+  color: #c5cfdd;
+  font-size: 14px;
+}
+
+footer a {
+  display: block;
+  margin: 8px 0;
+}
+
+.copyright {
+  text-align: center;
+  border-top: 1px solid #ffffff20;
+  padding-top: 20px;
+  font-size: 13px;
+  color: #aeb9c9;
+}
+
+@media(max-width: 800px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 76px;
+    left: 0;
+    width: 100%;
+    background: var(--navy);
+    flex-direction: column;
+    align-items: stretch;
+    padding: 20px 6%;
+    gap: 0;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links li {
+    padding: 13px 0;
+    border-bottom: 1px solid #ffffff15;
+  }
+
+  .nav-button {
+    display: inline-block;
+  }
+
+  .intro-grid,
+  .cards,
+  .jobs-grid,
+  .steps,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .benefits {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 75px 0;
+  }
+
+  section {
+    padding: 58px 0;
+  }
+
+  .price-card {
+    padding: 28px 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container navbar">
+
+    <a href="#accueil" class="logo">
+      SIKA <span>STUDIO PRO</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Ouvrir le menu" aria-expanded="false">
+      ☰
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#accueil">Accueil</a></li>
+      <li><a href="#adhesion">Devenir membre</a></li>
+      <li><a href="#academy">Academy</a></li>
+      <li><a href="#emploi">Emploi</a></li>
+      <li><a href="#entrepreneurs">Entrepreneurs</a></li>
+      <li><a href="#ressources">Ressources</a></li>
+    </ul>
+
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="accueil">
+  <div class="container">
+
+    <div class="hero-label">
+      Une plateforme pour apprendre et évoluer
+    </div>
+
+    <h1>
+      Votre potentiel mérite
+      <span>de nouvelles possibilités.</span>
+    </h1>
+
+    <p>
+      Apprenez de nouvelles compétences, développez vos projets,
+      préparez votre avenir professionnel et découvrez des
+      opportunités grâce à SIKA STUDIO PRO.
+    </p>
+
+    <div class="buttons">
+      <a href="#adhesion" class="btn btn-gold">
+        Découvrir l'adhésion
+      </a>
+
+      <a href="#academy" class="btn btn-outline">
+        Explorer la plateforme
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <div class="container intro-grid">
+
+    <div class="intro-text">
+      <h2>Bienvenue chez SIKA STUDIO PRO</h2>
+
+      <p>
+        Nous construisons une plateforme destinée à rendre
+        l'apprentissage, les compétences numériques et les
+        ressources professionnelles plus accessibles.
+      </p>
+
+      <br>
+
+      <p>
+        Notre ambition est d'accompagner les apprenants,
+        les entrepreneurs, les créateurs et les personnes
+        à la recherche de nouvelles opportunités.
+      </p>
+    </div>
+
+    <div class="intro-box">
+      <strong>Notre engagement</strong>
+
+      <p>
+        Proposer des contenus utiles, des formations pratiques,
+        des ressources accessibles et des outils adaptés
+        aux réalités du Bénin et de l'Afrique francophone.
+      </p>
+
+      <br>
+
+      <strong>Notre devise</strong>
+      <p>Apprendre. Entreprendre. Innover. Évoluer.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="membership" id="adhesion">
+  <div class="container">
+
+    <div class="section-title">
+      <h2>Pourquoi devenir membre ?</h2>
+      <div class="gold-line"></div>
+      <p>
+        Une adhésion annuelle pour accéder à un ensemble
+        de formations, de ressources et d'avantages
+        réservés aux membres.
+      </p>
+    </div>
+
+    <div class="price-card">
+
+      <h3>Adhésion annuelle SIKA STUDIO PRO</h3>
+
+      <div class="price">
+        2 000 <span>FCFA</span>
+      </div>
+
+      <div class="duration">Valable pendant 12 mois</div>
+
+      <p>
+        Développez vos compétences et profitez
+        des services réservés aux membres.
+      </p>
+
+      <div class="benefits">
+
+        <div class="benefit">
+          <b>✓ Académie</b><br>
+          Accès aux formations gratuites publiées.
+        </div>
+
+        <div class="benefit">
+          <b>✓ Ressources numériques</b><br>
+          Guides, fiches pratiques et modèles.
+        </div>
+
+        <div class="benefit">
+          <b>✓ Compétences professionnelles</b><br>
+          Exercices et projets d'apprentissage.
+        </div>
+
+        <div class="benefit">
+          <b>✓ Intelligence artificielle</b><br>
+          Initiation aux outils numériques et IA.
+        </div>
+
+        <div class="benefit">
+          <b>✓ Alertes personnalisées</b><br>
+          Opportunités correspondant à vos critères.
+        </div>
+
+        <div class="benefit">
+          <b>✓ Espace membres</b><br>
+          Accès aux contenus et services réservés.
+        </div>
+
+      </div>
+
+      <a href="#inscription" class="btn btn-gold">
+        Découvrir comment devenir membre
+      </a>
+
+      <p class="note">
+        L'adhésion ne garantit ni emploi, ni revenu,
+        ni recrutement. Les avantages sont accessibles
+        selon les contenus et services effectivement publiés.
+      </p>
+
+    </div>
+  </div>
+</section>
+
+<section id="academy">
+  <div class="container">
+
+    <div class="section-title">
+      <h2>SIKA STUDIO PRO ACADEMY</h2>
+      <div class="gold-line"></div>
+      <p>
+        Développez des compétences utiles grâce à
+        des parcours d'apprentissage progressifs
+        et orientés vers la pratique.
+      </p>
+    </div>
+
+    <div class="cards">
+
+      <article class="card">
+        <div class="icon">🤖</div>
+        <h3>Intelligence artificielle</h3>
+        <p>
+          Découvrez ChatGPT, les outils d'intelligence
+          artificielle et leurs applications professionnelles.
+        </p>
+        <a href="#adhesion">Découvrir les avantages →</a>
+      </article>
+
+      <article class="card">
+        <div class="icon">💻</div>
+        <h3>Compétences numériques</h3>
+        <p>
+          Apprenez la bureautique, la création graphique,
+          le marketing digital et les outils numériques.
+        </p>
+        <a href="#adhesion">Découvrir les avantages →</a>
+      </article>
+
+      <article class="card">
+        <div class="icon">📈</div>
+        <h3>Vente et entrepreneuriat</h3>
+        <p>
+          Développez vos capacités commerciales,
+          votre stratégie et votre esprit entrepreneurial.
+        </p>
+        <a href="#adhesion">Découvrir les avantages →</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="jobs" id="emploi">
+  <div class="container">
+
+    <div class="section-title">
+      <h2>Emploi & Opportunités</h2>
+      <div class="gold-line"></div>
+      <p>
+        Découvrez des opportunités professionnelles,
+        développez votre profil et préparez vos candidatures.
+      </p>
+    </div>
+
+    <div class="jobs-grid">
+
+      <div class="job-box">
+        <h3>Pour les demandeurs d'emploi</h3>
+        <p>
+          Consultez les offres, découvrez les secteurs
+          qui recrutent et préparez votre candidature.
+          Vous pourrez également créer un profil professionnel
+          et définir vos domaines de recherche.
+        </p>
+      </div>
+
+      <div class="job-box">
+        <h3>Pour les recruteurs</h3>
+        <p>
+          À terme, les entreprises et les professionnels
+          pourront présenter leurs besoins et publier
+          des opportunités sur notre plateforme.
+        </p>
+      </div>
+
+    </div>
+
+    <p class="job-notice">
+      La consultation des offres et les candidatures
+      resteront gratuites. Les alertes personnalisées
+      seront proposées aux membres qui les activent.
+      Les annonces devront être vérifiées avant diffusion.
+    </p>
+
+  </div>
+</section>
+
+<section id="entrepreneurs">
+  <div class="container">
+
+    <div class="section-title">
+      <h2>Espace Entrepreneurs</h2>
+      <div class="gold-line"></div>
+      <p>
+        Des ressources et des outils pour transformer
+        vos idées en projets structurés.
+      </p>
+    </div>
+
+    <div class="cards">
+
+      <article class="card">
+        <div class="icon">🚀</div>
+        <h3>Créer son activité</h3>
+        <p>
+          Découvrez les bases de la création d'entreprise,
+          la préparation de projet et l'organisation.
+        </p>
+      </article>
+
+      <article class="card">
+        <div class="icon">📊</div>
+        <h3>Développer son entreprise</h3>
+        <p>
+          Apprenez à mieux gérer vos activités,
+          vos clients et votre stratégie commerciale.
+        </p>
+      </article>
+
+      <article class="card">
+        <div class="icon">📢</div>
+        <h3>Visibilité numérique</h3>
+        <p>
+          Découvrez les outils pour présenter vos produits,
+          communiquer et développer votre présence en ligne.
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="membership" id="ressources">
+  <div class="container">
+
+    <div class="section-title">
+      <h2>Bibliothèque de ressources</h2>
+      <div class="gold-line"></div>
+      <p>
+        Des supports pédagogiques pour apprendre,
+        pratiquer et progresser.
+      </p>
+    </div>
+
+    <div class="cards">
+
+      <article class="card">
+        <div class="icon">📚</div>
+        <h3>Guides pratiques</h3>
+        <p>
+          Des documents pour comprendre les notions
+          importantes et avancer étape par étape.
+        </p>
+      </article>
+
+      <article class="card">
+        <div class="icon">📝</div>
+        <h3>Modèles et exercices</h3>
+        <p>
+          Des supports pour s'entraîner et mettre
+          en pratique les connaissances acquises.
+        </p>
+      </article>
+
+      <article class="card">
+        <div class="icon">🎯</div>
+        <h3>Projets pratiques</h3>
+        <p>
+          Des activités pour construire progressivement
+          un portfolio de réalisations.
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="inscription">
+  <div class="container">
+
+    <div class="section-title">
+      <h2>Comment rejoindre SIKA STUDIO PRO ?</h2>
+      <div class="gold-line"></div>
+      <p>
+        Un parcours simple et transparent pour devenir membre.
+      </p>
+    </div>
+
+    <div class="steps">
+
+      <div class="step">
+        <div class="step-number">1</div>
+        <h3>Découvrez</h3>
+        <p>
+          Consultez les avantages, les formations
+          et les services proposés.
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">2</div>
+        <h3>Inscrivez-vous</h3>
+        <p>
+          Créez votre compte et préparez votre
+          adhésion annuelle.
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">3</div>
+        <h3>Accédez à vos avantages</h3>
+        <p>
+          Après activation de votre adhésion,
+          profitez de votre espace membre.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="intro-box" style="max-width:750px;margin:25px auto 0;">
+      <strong>Ouverture progressive des inscriptions</strong>
+      <p>
+        Le système sécurisé de création de comptes,
+        de paiement et d'activation des adhésions
+        est en préparation. Aucun paiement ne doit
+        être effectué tant que ce système n'est pas opérationnel.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container">
+    <h2>Votre évolution commence ici.</h2>
+
+    <p>
+      Apprendre une nouvelle compétence, développer
+      une activité ou préparer un projet professionnel :
+      chaque étape compte.
+    </p>
+
+    <a href="#academy" class="btn btn-gold">
+      Explorer SIKA STUDIO PRO
+    </a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div>
+        <h3>SIKA STUDIO PRO</h3>
+        <p>
+          Une plateforme dédiée à l'apprentissage,
+          aux compétences, à l'entrepreneuriat
+          et à l'innovation.
+        </p>
+        <br>
+        <p>Apprendre. Entreprendre. Innover. Évoluer.</p>
+      </div>
+
+      <div>
+        <h4>Explorer</h4>
+        <a href="#academy">Academy</a>
+        <a href="#emploi">Emploi</a>
+        <a href="#entrepreneurs">Entrepreneurs</a>
+        <a href="#ressources">Ressources</a>
+      </div>
+
+      <div>
+        <h4>Plateforme</h4>
+        <a href="#accueil">Accueil</a>
+        <a href="#adhesion">Adhésion</a>
+        <a href="#inscription">Inscription</a>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      © 2026 SIKA STUDIO PRO. Tous droits réservés.
+    </div>
+
+  </div>
+</footer>
+
+<script>
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function() {
+  const isOpen = navLinks.classList.toggle("active");
+  menuToggle.setAttribute("aria-expanded", isOpen);
+  menuToggle.textContent = isOpen ? "✕" : "☰";
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", function() {
+    navLinks.classList.remove("active");
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.textContent = "☰";
+  });
+});
+</script>
+
+</body>
+</html>

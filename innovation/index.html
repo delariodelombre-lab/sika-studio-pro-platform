@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="INNOVATION & CRÉATEURS de SIKA STUDIO PRO : un espace dédié à la créativité, aux projets numériques et aux initiatives innovantes.">
+  <title>Innovation & Créateurs | SIKA STUDIO PRO</title>
+
+  <style>
+    :root {
+      --dark: #101827;
+      --dark2: #182438;
+      --gold: #e8b84b;
+      --light: #f4f6fa;
+      --text: #263247;
+      --muted: #69778c;
+      --white: #ffffff;
+      --border: #e4e9f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--light);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    header {
+      background: var(--dark);
+      padding: 18px 6%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      color: var(--gold);
+      font-weight: 800;
+      font-size: 20px;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    nav a {
+      color: white;
+      font-size: 13px;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #101827, #263c59);
+      color: white;
+      padding: 85px 7%;
+      text-align: center;
+    }
+
+    .tag {
+      display: inline-block;
+      color: var(--gold);
+      border: 1px solid var(--gold);
+      border-radius: 30px;
+      padding: 6px 16px;
+      font-size: 12px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(30px, 5vw, 48px);
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      max-width: 760px;
+      margin: auto;
+      color: #dce4f0;
+      font-size: 16px;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1120px;
+      margin: auto;
+    }
+
+    section {
+      padding: 65px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    .section-title h2 {
+      color: var(--dark);
+      font-size: 29px;
+      margin-bottom: 10px;
+    }
+
+    .section-title p {
+      color: var(--muted);
+      max-width: 720px;
+      margin: auto;
+    }
+
+    .notice {
+      background: #fff8e8;
+      border-left: 4px solid var(--gold);
+      padding: 18px 20px;
+      border-radius: 8px;
+      margin-bottom: 30px;
+      font-size: 14px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 25px;
+      transition: transform .2s, box-shadow .2s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 28px rgba(16, 24, 39, .08);
+    }
+
+    .icon {
+      font-size: 30px;
+      margin-bottom: 12px;
+    }
+
+    .card h3 {
+      color: var(--dark);
+      margin-bottom: 10px;
+      font-size: 19px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .status {
+      display: inline-block;
+      background: #fff2d5;
+      color: #805b12;
+      padding: 5px 10px;
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: bold;
+      margin-top: 15px;
+    }
+
+    .dark-section {
+      background: var(--dark);
+      color: white;
+    }
+
+    .dark-section .section-title h2 {
+      color: white;
+    }
+
+    .dark-section .section-title p {
+      color: #c4cede;
+    }
+
+    .dark-card {
+      background: var(--dark2);
+      border: 1px solid #34445b;
+    }
+
+    .dark-card h3 {
+      color: var(--gold);
+    }
+
+    .dark-card p {
+      color: #d1d9e5;
+    }
+
+    .steps {
+      counter-reset: step;
+    }
+
+    .step {
+      position: relative;
+      padding-left: 65px;
+      margin-bottom: 25px;
+    }
+
+    .step::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 43px;
+      height: 43px;
+      border-radius: 50%;
+      background: var(--gold);
+      color: var(--dark);
+      display: grid;
+      place-items: center;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    .step h3 {
+      color: var(--dark);
+      margin-bottom: 5px;
+    }
+
+    .step p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .cta {
+      background: white;
+      border-radius: 16px;
+      padding: 35px 25px;
+      text-align: center;
+      border: 1px solid var(--border);
+    }
+
+    .cta h2 {
+      color: var(--dark);
+      margin-bottom: 12px;
+    }
+
+    .cta p {
+      color: var(--muted);
+      margin-bottom: 22px;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 8px;
+      background: var(--gold);
+      color: var(--dark);
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .btn.secondary {
+      background: var(--dark);
+      color: white;
+    }
+
+    footer {
+      background: var(--dark);
+      color: #c4cede;
+      padding: 28px 6%;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    footer a {
+      color: var(--gold);
+      margin: 0 8px;
+    }
+
+    @media(max-width:600px) {
+      header {
+        justify-content: center;
+        text-align: center;
+      }
+
+      nav {
+        justify-content: center;
+      }
+
+      .hero {
+        padding: 65px 6%;
+      }
+
+      section {
+        padding: 48px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <a class="logo" href="../">SIKA STUDIO PRO</a>
+
+  <nav>
+    <a href="../">Accueil</a>
+    <a href="../academy/">Academy</a>
+    <a href="../emploi/">Emploi</a>
+    <a href="../entrepreneurs/">Entrepreneurs</a>
+    <a href="../ressources/">Ressources</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <span class="tag">INNOVATION & CRÉATEURS</span>
+  <h1>Donnez vie à vos idées.</h1>
+  <p>
+    Un espace consacré à la créativité, à la technologie et aux initiatives
+    qui peuvent transformer notre environnement. Imaginez, expérimentez,
+    construisez et faites évoluer vos projets.
+  </p>
+</div>
+
+<section>
+  <div class="container">
+
+    <div class="notice">
+      <strong>Information :</strong> cet espace est en cours de développement.
+      Les domaines présentés constituent les axes de travail de SIKA STUDIO PRO.
+      Les services de publication, de collaboration et de présentation de projets
+      seront ouverts progressivement.
+    </div>
+
+    <div class="section-title">
+      <h2>Les domaines de l'innovation</h2>
+      <p>
+        Découvrez les univers dans lesquels les créateurs et les porteurs
+        de projets peuvent apprendre, expérimenter et développer leurs compétences.
+      </p>
+    </div>
+
+    <div class="grid">
+
+      <article class="card">
+        <div class="icon">🎬</div>
+        <h3>Création de contenu</h3>
+        <p>
+          Vidéos, photographie, podcasts, publications et storytelling :
+          développez votre capacité à créer des contenus utiles et captivants.
+        </p>
+        <span class="status">Espace en préparation</span>
+      </article>
+
+      <article class="card">
+        <div class="icon">💻</div>
+        <h3>Projets numériques</h3>
+        <p>
+          Découvrez la création de sites web, les applications,
+          les outils numériques et les solutions digitales.
+        </p>
+        <span class="status">Espace en préparation</span>
+      </article>
+
+      <article class="card">
+        <div class="icon">🎨</div>
+        <h3>Design & identité visuelle</h3>
+        <p>
+          Apprenez à concevoir des visuels, des identités de marque,
+          des interfaces et des expériences créatives.
+        </p>
+        <span class="status">Espace en préparation</span>
+      </article>
+
+      <article class="card">
+        <div class="icon">🧠</div>
+        <h3>Idées & résolution de problèmes</h3>
+        <p>
+          Identifiez les besoins autour de vous et imaginez des solutions
+          concrètes, accessibles et adaptées aux réalités locales.
+        </p>
+        <span class="status">Espace en préparation</span>
+      </article>
+
+      <article class="card">
+        <div class="icon">🛠️</div>
+        <h3>Prototypage & expérimentation</h3>
+        <p>
+          Transformez une idée en première réalisation, testez-la,
+          recueillez des retours et améliorez progressivement votre solution.
+        </p>
+        <span class="status">Espace en préparation</span>
+      </article>
+
+      <article class="card">
+        <div class="icon">🤝</div>
+        <h3>Collaboration & communauté</h3>
+        <p>
+          Découvrez les possibilités de coopération entre créateurs,
+          développeurs, entrepreneurs et porteurs de projets.
+        </p>
+        <span class="status">Espace en préparation</span>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="dark-section">
+  <div class="container">
+
+    <div class="section-title">
+      <h2>De l'idée à la réalisation</h2>
+      <p>
+        Une démarche progressive pour transformer une intention
+        en projet concret et améliorer sa qualité.
+      </p>
+    </div>
+
+    <div class="grid">
+
+      <article class="card dark-card">
+        <div class="icon">🔎</div>
+        <h3>Observer</h3>
+        <p>
+          Comprendre un problème, étudier son environnement
+          et identifier les besoins réels.
+        </p>
+      </article>
+
+      <article class="card dark-card">
+        <div class="icon">💡</div>
+        <h3>Imaginer</h3>
+        <p>
+          Explorer différentes idées et choisir une solution
+          pertinente selon les moyens disponibles.
+        </p>
+      </article>
+
+      <article class="card dark-card">
+        <div class="icon">🚀</div>
+        <h3>Expérimenter</h3>
+        <p>
+          Construire une première version, la tester,
+          apprendre des erreurs et progresser.
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+
+    <div class="section-title">
+      <h2>Comment développer votre projet ?</h2>
+      <p>
+        Quelques étapes simples pour avancer avec méthode.
+      </p>
+    </div>
+
+    <div class="steps">
+
+      <div class="step">
+        <h3>Définissez votre idée</h3>
+        <p>
+          Décrivez ce que vous souhaitez créer, le besoin auquel
+          votre projet répond et les personnes concernées.
+        </p>
+      </div>
+
+      <div class="step">
+        <h3>Développez vos compétences</h3>
+        <p>
+          Identifiez les connaissances nécessaires et utilisez
+          les formations et ressources disponibles sur la plateforme.
+        </p>
+      </div>
+
+      <div class="step">
+        <h3>Construisez une première réalisation</h3>
+        <p>
+          Commencez simplement, testez votre travail et améliorez-le
+          à partir des résultats et des retours obtenus.
+        </p>
+      </div>
+
+      <div class="step">
+        <h3>Préparez votre présentation</h3>
+        <p>
+          Documentez votre démarche, rassemblez vos réalisations
+          et préparez un portfolio pour présenter votre travail.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="cta">
+      <h2>Votre prochaine idée peut devenir un projet.</h2>
+      <p>
+        Développez vos connaissances, explorez les ressources
+        et donnez progressivement forme à vos ambitions.
+      </p>
+
+      <div class="buttons">
+        <a class="btn" href="../academy/">Découvrir l'Academy</a>
+        <a class="btn secondary" href="../ressources/">Explorer les ressources</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p><strong>SIKA STUDIO PRO</strong></p>
+  <p>Apprendre. Entreprendre. Innover. Évoluer.</p>
+
+  <p style="margin-top:12px">
+    <a href="../">Accueil</a>
+    <a href="../academy/">Academy</a>
+    <a href="../emploi/">Emploi</a>
+    <a href="../entrepreneurs/">Entrepreneurs</a>
+    <a href="../ressources/">Ressources</a>
+  </p>
+
+  <p style="margin-top:15px">
+    © SIKA STUDIO PRO. Tous droits réservés.
+  </p>
+</footer>
+
+</body>
+  </html>

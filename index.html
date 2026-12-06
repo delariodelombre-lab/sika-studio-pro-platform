@@ -7,7 +7,7 @@
 
 <title>SIKA STUDIO PRO | Apprendre, Entreprendre, Innover</title>
 
-<meta name="description" content="SIKA STUDIO PRO : une plateforme de formation, de compétences, d'entrepreneuriat et d'opportunités professionnelles au Bénin et en Afrique.">
+<meta name="description" content="SIKA STUDIO PRO est une plateforme dédiée à la formation, aux compétences numériques, à l'entrepreneuriat, aux ressources et aux opportunités professionnelles au Bénin et en Afrique francophone.">
 
 <style>
 :root {
@@ -28,6 +28,10 @@
   scroll-behavior: smooth;
 }
 
+html {
+  scroll-padding-top: 90px;
+}
+
 body {
   font-family: Arial, Helvetica, sans-serif;
   color: var(--text);
@@ -40,10 +44,22 @@ a {
   color: inherit;
 }
 
+button {
+  font: inherit;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 4px;
+}
+
 .container {
   width: min(1150px, 92%);
   margin: auto;
 }
+
+/* EN-TÊTE ET NAVIGATION */
 
 header {
   background: var(--navy);
@@ -66,6 +82,7 @@ header {
   font-size: 21px;
   font-weight: 800;
   letter-spacing: 1px;
+  white-space: nowrap;
 }
 
 .logo span {
@@ -80,16 +97,12 @@ header {
   font-size: 14px;
 }
 
-.nav-links a:hover {
-  color: var(--gold-light);
+.nav-links a {
+  transition: color .2s ease;
 }
 
-.nav-button {
-  background: var(--gold);
-  color: var(--navy);
-  padding: 11px 17px;
-  border-radius: 6px;
-  font-weight: bold;
+.nav-links a:hover {
+  color: var(--gold-light);
 }
 
 .menu-toggle {
@@ -100,6 +113,49 @@ header {
   font-size: 28px;
   cursor: pointer;
 }
+
+/* BOUTONS */
+
+.btn {
+  display: inline-block;
+  padding: 14px 23px;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: transform .2s ease, background .2s ease;
+  text-align: center;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+.btn-gold:hover {
+  background: var(--gold-light);
+}
+
+.btn-outline {
+  border: 1px solid white;
+  color: white;
+}
+
+.btn-outline:hover {
+  background: white;
+  color: var(--navy);
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+/* SECTION PRINCIPALE */
 
 .hero {
   background: linear-gradient(125deg, #101b32, #233b60);
@@ -136,34 +192,7 @@ header {
   font-size: 17px;
 }
 
-.buttons {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 14px;
-}
-
-.btn {
-  display: inline-block;
-  padding: 14px 23px;
-  border-radius: 6px;
-  font-weight: bold;
-  transition: .2s;
-}
-
-.btn:hover {
-  transform: translateY(-3px);
-}
-
-.btn-gold {
-  background: var(--gold);
-  color: var(--navy);
-}
-
-.btn-outline {
-  border: 1px solid white;
-  color: white;
-}
+/* SECTIONS */
 
 section {
   padding: 75px 0;
@@ -182,7 +211,7 @@ section {
 
 .section-title p {
   color: var(--muted);
-  max-width: 680px;
+  max-width: 720px;
   margin: auto;
 }
 
@@ -193,6 +222,8 @@ section {
   margin: 15px auto;
   border-radius: 5px;
 }
+
+/* PRÉSENTATION */
 
 .intro-grid {
   display: grid;
@@ -218,13 +249,15 @@ section {
   color: var(--navy);
 }
 
+/* ADHÉSION */
+
 .membership {
   background: var(--light);
 }
 
 .price-card {
   background: white;
-  max-width: 700px;
+  max-width: 760px;
   margin: auto;
   padding: 40px;
   border-radius: 15px;
@@ -263,7 +296,7 @@ section {
 }
 
 .benefit {
-  padding: 13px;
+  padding: 15px;
   background: var(--light);
   border-radius: 7px;
 }
@@ -278,6 +311,18 @@ section {
   margin-top: 20px;
 }
 
+.notice {
+  background: #fff8e9;
+  border-left: 4px solid var(--gold);
+  padding: 17px;
+  border-radius: 6px;
+  text-align: left;
+  margin-top: 25px;
+  font-size: 14px;
+}
+
+/* CARTES */
+
 .cards {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -290,7 +335,7 @@ section {
   border-radius: 10px;
   box-shadow: 0 5px 25px #101b320c;
   border: 1px solid #e9edf3;
-  transition: .2s;
+  transition: transform .2s ease, border-color .2s ease;
 }
 
 .card:hover {
@@ -320,6 +365,8 @@ section {
   font-weight: bold;
   font-size: 14px;
 }
+
+/* EMPLOI */
 
 .jobs {
   background: var(--navy);
@@ -359,9 +406,11 @@ section {
 .job-notice {
   text-align: center;
   color: #d5deeb;
-  font-size: 13px;
+  font-size: 14px;
   margin-top: 25px;
 }
+
+/* ÉTAPES */
 
 .steps {
   display: grid;
@@ -391,6 +440,8 @@ section {
   margin-bottom: 10px;
 }
 
+/* APPEL À L'ACTION */
+
 .cta {
   background: #f4f6fa;
   text-align: center;
@@ -403,10 +454,12 @@ section {
 }
 
 .cta p {
-  max-width: 650px;
+  max-width: 700px;
   margin: 0 auto 25px;
   color: var(--muted);
 }
+
+/* PIED DE PAGE */
 
 footer {
   background: #0b1426;
@@ -421,12 +474,14 @@ footer {
   margin-bottom: 30px;
 }
 
-footer h3, footer h4 {
+footer h3,
+footer h4 {
   color: var(--gold);
   margin-bottom: 15px;
 }
 
-footer p, footer a {
+footer p,
+footer a {
   color: #c5cfdd;
   font-size: 14px;
 }
@@ -436,6 +491,10 @@ footer a {
   margin: 8px 0;
 }
 
+footer a:hover {
+  color: var(--gold-light);
+}
+
 .copyright {
   text-align: center;
   border-top: 1px solid #ffffff20;
@@ -443,6 +502,8 @@ footer a {
   font-size: 13px;
   color: #aeb9c9;
 }
+
+/* RESPONSIVE */
 
 @media(max-width: 800px) {
   .menu-toggle {
@@ -471,10 +532,6 @@ footer a {
     border-bottom: 1px solid #ffffff15;
   }
 
-  .nav-button {
-    display: inline-block;
-  }
-
   .intro-grid,
   .cards,
   .jobs-grid,
@@ -499,6 +556,15 @@ footer a {
     padding: 28px 20px;
   }
 }
+
+@media(prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+}
 </style>
 </head>
 
@@ -507,12 +573,17 @@ footer a {
 <header>
   <div class="container navbar">
 
-    <a href="#accueil" class="logo">
+    <a href="#accueil" class="logo" aria-label="SIKA STUDIO PRO - Accueil">
       SIKA <span>STUDIO PRO</span>
     </a>
 
-    <button class="menu-toggle" id="menuToggle"
-      aria-label="Ouvrir le menu" aria-expanded="false">
+    <button
+      class="menu-toggle"
+      id="menuToggle"
+      type="button"
+      aria-label="Ouvrir le menu"
+      aria-controls="navLinks"
+      aria-expanded="false">
       ☰
     </button>
 
@@ -530,11 +601,13 @@ footer a {
 
 <main>
 
+<!-- ACCUEIL -->
+
 <section class="hero" id="accueil">
   <div class="container">
 
     <div class="hero-label">
-      Une plateforme pour apprendre et évoluer
+      Apprendre. Entreprendre. Innover. Évoluer.
     </div>
 
     <h1>
@@ -543,9 +616,9 @@ footer a {
     </h1>
 
     <p>
-      Apprenez de nouvelles compétences, développez vos projets,
-      préparez votre avenir professionnel et découvrez des
-      opportunités grâce à SIKA STUDIO PRO.
+      Développez vos compétences, découvrez des formations,
+      faites progresser vos projets et préparez votre avenir
+      professionnel avec SIKA STUDIO PRO.
     </p>
 
     <div class="buttons">
@@ -555,7 +628,7 @@ footer a {
       </a>
 
       <a href="academy/" class="btn btn-outline">
-        Explorer la plateforme
+        Explorer l'Academy
       </a>
 
     </div>
@@ -563,24 +636,28 @@ footer a {
   </div>
 </section>
 
-<section>
+<!-- PRÉSENTATION -->
+
+<section id="presentation">
   <div class="container intro-grid">
 
     <div class="intro-text">
       <h2>Bienvenue chez SIKA STUDIO PRO</h2>
 
       <p>
-        Nous construisons une plateforme destinée à rendre
-        l'apprentissage, les compétences numériques et les
-        ressources professionnelles plus accessibles.
+        SIKA STUDIO PRO est une plateforme en développement
+        qui rassemble des ressources éducatives, des formations,
+        des compétences numériques, des outils pour les entrepreneurs
+        et des informations sur les opportunités professionnelles.
       </p>
 
       <br>
 
       <p>
-        Notre ambition est d'accompagner les apprenants,
-        les entrepreneurs, les créateurs et les personnes
-        à la recherche de nouvelles opportunités.
+        Notre ambition est de contribuer à l'évolution des apprenants,
+        des entrepreneurs, des créateurs et des personnes qui souhaitent
+        développer leurs compétences au Bénin et dans l'espace
+        francophone africain.
       </p>
     </div>
 
@@ -588,9 +665,10 @@ footer a {
       <strong>Notre engagement</strong>
 
       <p>
-        Proposer des contenus utiles, des formations pratiques,
-        des ressources accessibles et des outils adaptés
-        aux réalités du Bénin et de l'Afrique francophone.
+        Concevoir progressivement des contenus utiles,
+        des apprentissages pratiques et des ressources
+        adaptés aux réalités locales et aux besoins du monde
+        professionnel.
       </p>
 
       <br>
@@ -602,81 +680,104 @@ footer a {
   </div>
 </section>
 
+<!-- ADHÉSION -->
+
 <section class="membership" id="adhesion">
   <div class="container">
 
     <div class="section-title">
-      <h2>Pourquoi devenir membre ?</h2>
+      <h2>Devenir membre de SIKA STUDIO PRO</h2>
       <div class="gold-line"></div>
       <p>
-        Une adhésion annuelle pour accéder à un ensemble
-        de formations, de ressources et d'avantages
-        réservés aux membres.
+        Découvrez les avantages de l'adhésion annuelle
+ et les contenus qui seront progressivement proposés
+        aux membres de la plateforme.
       </p>
     </div>
 
     <div class="price-card">
 
-      <h3>Adhésion annuelle SIKA STUDIO PRO</h3>
+      <h3>Adhésion annuelle</h3>
 
       <div class="price">
         2 000 <span>FCFA</span>
       </div>
 
-      <div class="duration">Valable pendant 12 mois</div>
+      <div class="duration">Pour une durée de 12 mois</div>
 
       <p>
-        Développez vos compétences et profitez
-        des services réservés aux membres.
+        Une contribution annuelle donnant accès,
+        après activation, aux avantages et contenus
+        explicitement réservés aux membres.
       </p>
 
       <div class="benefits">
 
         <div class="benefit">
-          <b>✓ Académie</b><br>
-          Accès aux formations gratuites publiées.
+          <b>✓ Contenus réservés</b><br>
+          Accès aux ressources et contenus identifiés
+          comme réservés aux membres, au fur et à mesure
+          de leur publication.
         </div>
 
         <div class="benefit">
           <b>✓ Ressources numériques</b><br>
-          Guides, fiches pratiques et modèles.
+          Guides, fiches pratiques et modèles destinés
+          aux membres, lorsqu'ils seront disponibles.
         </div>
 
         <div class="benefit">
-          <b>✓ Compétences professionnelles</b><br>
-          Exercices et projets d'apprentissage.
+          <b>✓ Parcours complémentaires</b><br>
+          Accès aux contenus et parcours complémentaires
+          réservés aux membres, selon leur disponibilité.
         </div>
 
         <div class="benefit">
-          <b>✓ Intelligence artificielle</b><br>
-          Initiation aux outils numériques et IA.
+          <b>✓ Développement professionnel</b><br>
+          Ressources et activités complémentaires
+          pour renforcer vos compétences.
         </div>
 
         <div class="benefit">
           <b>✓ Alertes personnalisées</b><br>
-          Opportunités correspondant à vos critères.
+          Possibilité de recevoir des alertes facultatives
+          sur des opportunités correspondant à vos critères,
+          lorsque ce service sera disponible.
         </div>
 
         <div class="benefit">
           <b>✓ Espace membres</b><br>
-          Accès aux contenus et services réservés.
+          Accès aux fonctionnalités réservées aux membres
+          après leur mise en service.
         </div>
 
       </div>
 
       <a href="#inscription" class="btn btn-gold">
-        Découvrir comment devenir membre
+        Comprendre le fonctionnement de l'adhésion
       </a>
+
+      <div class="notice">
+        <strong>Important :</strong>
+        Les visiteurs peuvent découvrir librement la plateforme,
+        consulter les programmes de formation publiés,
+        accéder aux ressources publiques et consulter
+        les offres d'emploi. Les candidatures aux offres
+        restent gratuites.
+      </div>
 
       <p class="note">
         L'adhésion ne garantit ni emploi, ni revenu,
-        ni recrutement. Les avantages sont accessibles
-        selon les contenus et services effectivement publiés.
+        ni recrutement. Les avantages annoncés seront
+        accessibles uniquement lorsqu'ils auront été
+        effectivement mis en place.
       </p>
 
     </div>
   </div>
 </section>
+
+<!-- ACADEMY -->
 
 <section id="academy">
   <div class="container">
@@ -685,9 +786,9 @@ footer a {
       <h2>SIKA STUDIO PRO ACADEMY</h2>
       <div class="gold-line"></div>
       <p>
-        Développez des compétences utiles grâce à
-        des parcours d'apprentissage progressifs
-        et orientés vers la pratique.
+        Une académie dédiée à l'acquisition de compétences
+        pratiques, à l'apprentissage progressif et au
+        développement professionnel.
       </p>
     </div>
 
@@ -698,34 +799,51 @@ footer a {
         <h3>Intelligence artificielle</h3>
         <p>
           Découvrez ChatGPT, les outils d'intelligence
-          artificielle et leurs applications professionnelles.
+          artificielle et leurs applications dans les études,
+          les activités professionnelles et l'entrepreneuriat.
         </p>
-        <a href="#adhesion">Découvrir les avantages →</a>
+        <a href="academy/">Découvrir les formations →</a>
       </article>
 
       <article class="card">
         <div class="icon">💻</div>
         <h3>Compétences numériques</h3>
         <p>
-          Apprenez la bureautique, la création graphique,
-          le marketing digital et les outils numériques.
+          Explorez la bureautique, la création graphique,
+          la conception de sites web et les outils numériques.
         </p>
-        <a href="#adhesion">Découvrir les avantages →</a>
+        <a href="academy/">Découvrir les formations →</a>
       </article>
 
       <article class="card">
         <div class="icon">📈</div>
         <h3>Vente et entrepreneuriat</h3>
         <p>
-          Développez vos capacités commerciales,
-          votre stratégie et votre esprit entrepreneurial.
+          Développez vos compétences commerciales,
+          votre capacité de négociation et votre
+          esprit entrepreneurial.
         </p>
-        <a href="#adhesion">Découvrir les avantages →</a>
+        <a href="academy/">Découvrir les formations →</a>
       </article>
 
     </div>
+
+    <div class="buttons" style="margin-top:35px;">
+      <a href="academy/" class="btn btn-gold">
+        Explorer toutes les formations
+      </a>
+    </div>
+
+    <p class="note" style="text-align:center;">
+      Les programmes affichés dans l'Academy peuvent être
+      en préparation. Leur état de disponibilité est indiqué
+      sur les pages correspondantes.
+    </p>
+
   </div>
 </section>
+
+<!-- EMPLOI -->
 
 <section class="jobs" id="emploi">
   <div class="container">
@@ -734,8 +852,9 @@ footer a {
       <h2>Emploi & Opportunités</h2>
       <div class="gold-line"></div>
       <p>
-        Découvrez des opportunités professionnelles,
-        développez votre profil et préparez vos candidatures.
+        Un espace destiné à faciliter l'information professionnelle,
+        la préparation des candidatures et la découverte
+        d'opportunités.
       </p>
     </div>
 
@@ -744,10 +863,11 @@ footer a {
       <div class="job-box">
         <h3>Pour les demandeurs d'emploi</h3>
         <p>
-          Consultez les offres, découvrez les secteurs
-          qui recrutent et préparez votre candidature.
-          Vous pourrez également créer un profil professionnel
-          et définir vos domaines de recherche.
+          Consultez les offres publiées, découvrez les secteurs
+          d'activité et préparez vos candidatures. À terme,
+          des outils complémentaires pourront vous aider
+          à organiser votre recherche d'emploi et à présenter
+          votre profil professionnel.
         </p>
       </div>
 
@@ -755,22 +875,26 @@ footer a {
         <h3>Pour les recruteurs</h3>
         <p>
           À terme, les entreprises et les professionnels
-          pourront présenter leurs besoins et publier
-          des opportunités sur notre plateforme.
+          pourront disposer d'outils adaptés pour présenter
+          leurs besoins et proposer des opportunités
+          aux candidats.
         </p>
       </div>
 
     </div>
 
     <p class="job-notice">
-      La consultation des offres et les candidatures
-      resteront gratuites. Les alertes personnalisées
-      seront proposées aux membres qui les activent.
-      Les annonces devront être vérifiées avant diffusion.
+      La consultation des offres et les candidatures sont gratuites.
+      Les alertes personnalisées seront facultatives et proposées
+      uniquement lorsque le service sera opérationnel.
+      Les annonces devront être contrôlées avant leur diffusion.
+      Aucune offre ni aucun recrutement ne sont garantis.
     </p>
 
   </div>
 </section>
+
+<!-- ENTREPRENEURS -->
 
 <section id="entrepreneurs">
   <div class="container">
@@ -779,8 +903,8 @@ footer a {
       <h2>Espace Entrepreneurs</h2>
       <div class="gold-line"></div>
       <p>
-        Des ressources et des outils pour transformer
-        vos idées en projets structurés.
+        Des connaissances, des ressources et des outils
+        pour structurer vos idées et développer vos activités.
       </p>
     </div>
 
@@ -791,7 +915,8 @@ footer a {
         <h3>Créer son activité</h3>
         <p>
           Découvrez les bases de la création d'entreprise,
-          la préparation de projet et l'organisation.
+          l'étude d'une idée, la préparation d'un projet
+          et les premières étapes de lancement.
         </p>
       </article>
 
@@ -799,8 +924,9 @@ footer a {
         <div class="icon">📊</div>
         <h3>Développer son entreprise</h3>
         <p>
-          Apprenez à mieux gérer vos activités,
-          vos clients et votre stratégie commerciale.
+          Apprenez à mieux organiser vos activités,
+          comprendre vos clients et améliorer
+          votre stratégie commerciale.
         </p>
       </article>
 
@@ -808,14 +934,17 @@ footer a {
         <div class="icon">📢</div>
         <h3>Visibilité numérique</h3>
         <p>
-          Découvrez les outils pour présenter vos produits,
-          communiquer et développer votre présence en ligne.
+          Découvrez les outils et les méthodes pour
+          présenter vos produits, communiquer avec
+          votre public et renforcer votre présence en ligne.
         </p>
       </article>
 
     </div>
   </div>
 </section>
+
+<!-- RESSOURCES -->
 
 <section class="membership" id="ressources">
   <div class="container">
@@ -824,8 +953,9 @@ footer a {
       <h2>Bibliothèque de ressources</h2>
       <div class="gold-line"></div>
       <p>
-        Des supports pédagogiques pour apprendre,
-        pratiquer et progresser.
+        Des supports pédagogiques et professionnels
+        pour comprendre, apprendre et mettre en pratique
+        de nouvelles connaissances.
       </p>
     </div>
 
@@ -835,8 +965,9 @@ footer a {
         <div class="icon">📚</div>
         <h3>Guides pratiques</h3>
         <p>
-          Des documents pour comprendre les notions
-          importantes et avancer étape par étape.
+          Des documents pédagogiques pour comprendre
+          les notions essentielles et progresser
+          étape par étape.
         </p>
       </article>
 
@@ -844,8 +975,9 @@ footer a {
         <div class="icon">📝</div>
         <h3>Modèles et exercices</h3>
         <p>
-          Des supports pour s'entraîner et mettre
-          en pratique les connaissances acquises.
+          Des supports pour s'entraîner, appliquer
+          les connaissances acquises et améliorer
+          ses réalisations.
         </p>
       </article>
 
@@ -853,14 +985,23 @@ footer a {
         <div class="icon">🎯</div>
         <h3>Projets pratiques</h3>
         <p>
-          Des activités pour construire progressivement
-          un portfolio de réalisations.
+          Des activités guidées pour développer
+          des compétences concrètes et constituer
+          progressivement un portfolio.
         </p>
       </article>
 
     </div>
+
+    <p class="note" style="text-align:center;">
+      Les ressources accessibles au public seront clairement
+      distinguées des contenus réservés aux membres.
+    </p>
+
   </div>
 </section>
+
+<!-- INSCRIPTION ET FONCTIONNEMENT -->
 
 <section id="inscription">
   <div class="container">
@@ -869,130 +1010,12 @@ footer a {
       <h2>Comment rejoindre SIKA STUDIO PRO ?</h2>
       <div class="gold-line"></div>
       <p>
-        Un parcours simple et transparent pour devenir membre.
+        L'adhésion est conçue pour suivre un processus
+        simple, transparent et sécurisé.
       </p>
     </div>
 
     <div class="steps">
 
       <div class="step">
-        <div class="step-number">1</div>
-        <h3>Découvrez</h3>
-        <p>
-          Consultez les avantages, les formations
-          et les services proposés.
-        </p>
-      </div>
-
-      <div class="step">
-        <div class="step-number">2</div>
-        <h3>Inscrivez-vous</h3>
-        <p>
-          Créez votre compte et préparez votre
-          adhésion annuelle.
-        </p>
-      </div>
-
-      <div class="step">
-        <div class="step-number">3</div>
-        <h3>Accédez à vos avantages</h3>
-        <p>
-          Après activation de votre adhésion,
-          profitez de votre espace membre.
-        </p>
-      </div>
-
-    </div>
-
-    <div class="intro-box" style="max-width:750px;margin:25px auto 0;">
-      <strong>Ouverture progressive des inscriptions</strong>
-      <p>
-        Le système sécurisé de création de comptes,
-        de paiement et d'activation des adhésions
-        est en préparation. Aucun paiement ne doit
-        être effectué tant que ce système n'est pas opérationnel.
-      </p>
-    </div>
-
-  </div>
-</section>
-
-<section class="cta">
-  <div class="container">
-    <h2>Votre évolution commence ici.</h2>
-
-    <p>
-      Apprendre une nouvelle compétence, développer
-      une activité ou préparer un projet professionnel :
-      chaque étape compte.
-    </p>
-
-    <a href="academy/" class="btn btn-gold">
-      Explorer SIKA STUDIO PRO
-    </a>
-  </div>
-</section>
-
-</main>
-
-<footer>
-  <div class="container">
-
-    <div class="footer-grid">
-
-      <div>
-        <h3>SIKA STUDIO PRO</h3>
-        <p>
-          Une plateforme dédiée à l'apprentissage,
-          aux compétences, à l'entrepreneuriat
-          et à l'innovation.
-        </p>
-        <br>
-        <p>Apprendre. Entreprendre. Innover. Évoluer.</p>
-      </div>
-
-      <div>
-        <h4>Explorer</h4>
-        <a href="academy/">Academy</a>
-        <a href="#emploi">Emploi</a>
-        <a href="#entrepreneurs">Entrepreneurs</a>
-        <a href="#ressources">Ressources</a>
-      </div>
-
-      <div>
-        <h4>Plateforme</h4>
-        <a href="#accueil">Accueil</a>
-        <a href="#adhesion">Adhésion</a>
-        <a href="#inscription">Inscription</a>
-      </div>
-
-    </div>
-
-    <div class="copyright">
-      © 2026 SIKA STUDIO PRO. Tous droits réservés.
-    </div>
-
-  </div>
-</footer>
-
-<script>
-const menuToggle = document.getElementById("menuToggle");
-const navLinks = document.getElementById("navLinks");
-
-menuToggle.addEventListener("click", function() {
-  const isOpen = navLinks.classList.toggle("active");
-  menuToggle.setAttribute("aria-expanded", isOpen);
-  menuToggle.textContent = isOpen ? "✕" : "☰";
-});
-
-document.querySelectorAll(".nav-links a").forEach(link => {
-  link.addEventListener("click", function() {
-    navLinks.classList.remove("active");
-    menuToggle.setAttribute("aria-expanded", "false");
-    menuToggle.textContent = "☰";
-  });
-});
-</script>
-
-</body>
-  </html>
+        <div class="step-

@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="La communauté SIKA STUDIO PRO : apprendre ensemble, partager des connaissances et développer des collaborations.">
+
+  <title>Communauté | SIKA STUDIO PRO</title>
+
+  <style>
+    :root {
+      --dark: #101827;
+      --dark2: #1b2a40;
+      --gold: #e8b84b;
+      --light: #f4f6fa;
+      --text: #263247;
+      --muted: #69778c;
+      --white: #ffffff;
+      --border: #e4e9f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--light);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    header {
+      background: var(--dark);
+      padding: 18px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      color: var(--gold);
+      font-weight: 800;
+      font-size: 20px;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    nav a {
+      color: white;
+      font-size: 13px;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #101827, #263c59);
+      color: white;
+      padding: 85px 7%;
+      text-align: center;
+    }
+
+    .tag {
+      display: inline-block;
+      color: var(--gold);
+      border: 1px solid var(--gold);
+      border-radius: 30px;
+      padding: 6px 16px;
+      font-size: 12px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(30px, 5vw, 47px);
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      max-width: 760px;
+      margin: auto;
+      color: #dce4f0;
+      font-size: 16px;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1120px;
+      margin: auto;
+    }
+
+    section {
+      padding: 65px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    .section-title h2 {
+      color: var(--dark);
+      font-size: 29px;
+      margin-bottom: 10px;
+    }
+
+    .section-title p {
+      color: var(--muted);
+      max-width: 720px;
+      margin: auto;
+    }
+
+    .notice {
+      background: #fff8e8;
+      border-left: 4px solid var(--gold);
+      padding: 18px 20px;
+      border-radius: 8px;
+      margin-bottom: 30px;
+      font-size: 14px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 25px;
+      transition: transform .2s, box-shadow .2s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 28px rgba(16, 24, 39, .08);
+    }
+
+    .icon {
+      font-size: 30px;
+      margin-bottom: 12px;
+    }
+
+    .card h3 {
+      color: var(--dark);
+      margin-bottom: 10px;
+      font-size: 19px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .status {
+      display: inline-block;
+      background: #fff2d5;
+      color: #805b12;
+      padding: 5px 10px;
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: bold;
+      margin-top: 15px;
+    }
+
+    .dark-section {
+      background: var(--dark);
+      color: white;
+    }
+
+    .dark-section .section-title h2 {
+      color: white;
+    }
+
+    .dark-section .section-title p {
+      color: #c4cede;
+    }
+
+    .dark-card {
+      background: var(--dark2);
+      border: 1px solid #34445b;
+    }
+
+    .dark-card h3 {
+      color: var(--gold);
+    }
+
+    .dark-card p {
+      color: #d1d9e5;
+    }
+
+    .steps {
+      max-width: 800px;
+      margin: auto;
+      counter-reset: step;
+    }
+
+    .step {
+      position: relative;
+      padding-left: 65px;
+      margin-bottom: 28px;
+    }
+
+    .step::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 43px;
+      height: 43px;
+      border-radius: 50%;
+      background: var(--gold);
+      color: var(--dark);
+      display: grid;
+      place-items: center;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    .step h3 {
+      color: var(--dark);
+      margin-bottom: 5px;
+    }
+
+    .step p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .values {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 15px;
+    }
+
+    .value {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      font-weight: bold;
+      color: var(--dark);
+    }
+
+    .cta {
+      background: white;
+      border-radius: 16px;
+      padding: 35px 25px;
+      text-align: center;
+      border: 1px solid var(--border);
+    }
+
+    .cta h2 {
+      color: var(--dark);
+      margin-bottom: 12px;
+    }
+
+    .cta p {
+      color: var(--muted);
+      margin-bottom: 22px;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 8px;
+      background: var(--gold);
+      color: var(--dark);
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .btn.secondary {
+      background: var(--dark);
+      color: white;
+    }
+
+    footer {
+      background: var(--dark);
+      color: #c4cede;
+      padding: 28px 6%;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    footer a {
+      color: var(--gold);
+      margin: 0 8px;
+    }
+
+    @media(max-width:600px) {
+      header {
+        justify-content: center;
+        text-align: center;
+      }
+
+      nav {
+        justify-content: center;
+      }
+
+      .hero {
+        padding: 65px 6%;
+      }
+
+      section {
+        padding: 48px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <a class="logo" href="../">SIKA STUDIO PRO</a>
+
+  <nav>
+    <a href="../">Accueil</a>
+    <a href="../academy/">Academy</a>
+    <a href="../emploi/">Emploi</a>
+    <a href="../entrepreneurs/">Entrepreneurs</a>
+    <a href="../ressources/">Ressources</a>
+    <a href="../innovation/">Innovation</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <span class="tag">COMMUNAUTÉ SIKA STUDIO PRO</span>
+
+  <h1>Ensemble, nous allons plus loin.</h1>
+
+  <p>
+    Un espace qui encourage l'entraide, le partage de connaissances,
+    les échanges professionnels et les collaborations.
+    Parce que les grandes réalisations naissent aussi de la force du collectif.
+  </p>
+</div>
+
+<section>
+  <div class="container">
+
+    <div class="notice">
+      <strong>Information :</strong>
+      l'espace communautaire est en cours de développement.
+      Les activités, les échanges organisés et les fonctionnalités
+      réservées aux membres seront ouverts progressivement.
+      Cette page ne constitue pas encore un espace de discussion privé.
+    </div>
+
+    <div class="section-title">
+      <h2>Une communauté autour de six valeurs</h2>
+
+      <p>
+        Nous voulons construire un environnement où chacun peut apprendre,
+        partager son expérience et progresser dans un esprit de respect.
+      </p>
+    </div>
+
+    <div class="grid">
+
+      <article class="card">
+        <div class="icon">🤝</div>
+        <h3>Entraide</h3>
+        <p>
+          Encourager les membres à partager leurs connaissances,
+          leurs expériences et leurs conseils utiles.
+        </p>
+        <span class="status">En préparation</span>
+      </article>
+
+      <article class="card">
+        <div class="icon">📚</div>
+        <h3>Apprentissage collectif</h3>
+        <p>
+          Apprendre ensemble à travers des discussions,
+          des exercices, des ateliers et des activités éducatives.
+        </p>
+        <span class="status">En préparation</span>
+      </article>
+
+      <article class="card">
+        <div class="icon">🌍</div>
+        <h3>Ouverture</h3>
+        <p>
+          Favoriser les échanges entre personnes de différentes
+          villes, régions, professions et cultures.
+        </p>
+        <span class="status">En préparation</span>
+      </article>
+
+      <article class="card">
+        <div class="icon">🚀</div>
+        <h3>Collaboration</h3>
+        <p>
+          Encourager les initiatives communes et les partenariats
+          entre personnes qui partagent des objectifs compatibles.
+        </p>
+        <span class="status">En préparation</span>
+      </article>
+
+      <article class="card">
+        <div class="icon">🏆</div>
+        <h3>Valorisation des talents</h3>
+        <p>
+          Mettre progressivement en lumière les compétences,
+          les réalisations et les projets des participants.
+        </p>
+        <span class="status">En préparation</span>
+      </article>
+
+      <article class="card">
+        <div class="icon">💡</div>
+        <h3>Partage d'opportunités</h3>
+        <p>
+          Faire circuler des informations utiles sur les formations,
+          les événements, les concours et les initiatives professionnelles.
+        </p>
+        <span class="status">En préparation</span>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="dark-section">
+  <div class="container">
+
+    <div class="section-title">
+      <h2>Les activités communautaires envisagées</h2>
+
+      <p>
+        Des activités progressives pour créer une communauté
+        dynamique, constructive et tournée vers l'action.
+      </p>
+    </div>
+
+    <div class="grid">
+
+      <article class="card dark-card">
+        <div class="icon">💬</div>
+        <h3>Échanges & discussions</h3>
+        <p>
+          Des espaces d'échange autour de l'apprentissage,
+          de l'entrepreneuriat et des métiers du numérique.
+        </p>
+      </article>
+
+      <article class="card dark-card">
+        <div class="icon">🎓</div>
+        <h3>Rencontres éducatives</h3>
+        <p>
+          Des ateliers, présentations et séances de partage
+          d'expérience autour de compétences pratiques.
+        </p>
+      </article>
+
+      <article class="card dark-card">
+        <div class="icon">🌟</div>
+        <h3>Projets & initiatives</h3>
+        <p>
+          Des occasions de présenter des réalisations,
+          de découvrir des idées et d'explorer des collaborations.
+        </p>
+      </article>
+
+      <article class="card dark-card">
+        <div class="icon">📢</div>
+        <h3>Informations utiles</h3>
+        <p>
+          Des actualités sur les ressources, les activités,
+          les formations et les opportunités vérifiées.
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+
+    <div class="section-title">
+      <h2>Comment contribuer à la communauté ?</h2>
+
+      <p>
+        Chacun peut apporter quelque chose de positif,
+        quel que soit son niveau d'expérience.
+      </p>
+    </div>
+
+    <div class="steps">
+
+      <div class="step">
+        <h3>Apprendre et rester curieux</h3>
+        <p>
+          Découvrez les formations et les ressources pour développer
+          vos connaissances et vos compétences.
+        </p>
+      </div>
+
+      <div class="step">
+        <h3>Partager ce que vous savez</h3>
+        <p>
+          Transmettez vos expériences, vos méthodes et les enseignements
+          tirés de vos réalisations.
+        </p>
+      </div>
+
+      <div class="step">
+        <h3>Respecter les autres</h3>
+        <p>
+          Privilégiez les échanges constructifs, la politesse,
+          la confidentialité et l'ouverture d'esprit.
+        </p>
+      </div>
+
+      <div class="step">
+        <h3>Construire ensemble</h3>
+        <p>
+          Identifiez les possibilités de collaboration
+          et participez aux initiatives lorsqu'elles seront disponibles.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+
+    <div class="section-title">
+      <h2>Nos principes de communauté</h2>
+      <p>
+        Les relations humaines doivent rester au centre de notre développement.
+      </p>
+    </div>
+
+    <div class="values">
+      <div class="value">Respect mutuel</div>
+      <div class="value">Esprit d'entraide</div>
+      <div class="value">Responsabilité</div>
+      <div class="value">Honnêteté</div>
+      <div class="value">Diversité</div>
+      <div class="value">Progrès collectif</div>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <div class="container">
+
+    <div class="cta">
+      <h2>Construisons quelque chose de positif ensemble.</h2>
+
+      <p>
+        Commencez par développer vos compétences,
+        découvrir les ressources et faire avancer vos projets.
+        La communauté évoluera progressivement avec la plateforme.
+      </p>
+
+      <div class="buttons">
+        <a class="btn" href="../academy/">Découvrir l'Academy</a>
+
+        <a class="btn secondary" href="../innovation/">
+          Explorer l'innovation
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+
+  <p><strong>SIKA STUDIO PRO</strong></p>
+
+  <p>Apprendre. Entreprendre. Innover. Évoluer.</p>
+
+  <p style="margin-top:12px">
+    <a href="../">Accueil</a>
+    <a href="../academy/">Academy</a>
+    <a href="../emploi/">Emploi</a>
+    <a href="../entrepreneurs/">Entrepreneurs</a>
+    <a href="../ressources/">Ressources</a>
+    <a href="../innovation/">Innovation</a>
+  </p>
+
+  <p style="margin-top:15px">
+    © SIKA STUDIO PRO. Tous droits réservés.
+  </p>
+
+</footer>
+
+</body>
+          </html>

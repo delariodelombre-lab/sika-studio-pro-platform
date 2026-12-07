@@ -7,7 +7,7 @@
 
 <title>SIKA STUDIO PRO | Apprendre, Entreprendre, Innover</title>
 
-<meta name="description" content="SIKA STUDIO PRO est une plateforme dédiée à la formation, aux compétences numériques, à l'entrepreneuriat, aux ressources et aux opportunités professionnelles au Bénin et en Afrique francophone.">
+<meta name="description" content="SIKA STUDIO PRO : formations, compétences numériques, entrepreneuriat, innovation, ressources et opportunités professionnelles au Bénin et en Afrique francophone.">
 
 <style>
 :root {
@@ -59,7 +59,7 @@ button:focus-visible {
   margin: auto;
 }
 
-/* EN-TÊTE ET NAVIGATION */
+/* EN-TÊTE */
 
 header {
   background: var(--navy);
@@ -92,9 +92,9 @@ header {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 19px;
   list-style: none;
-  font-size: 14px;
+  font-size: 13px;
 }
 
 .nav-links a {
@@ -155,7 +155,7 @@ header {
   gap: 14px;
 }
 
-/* SECTION PRINCIPALE */
+/* ACCUEIL */
 
 .hero {
   background: linear-gradient(125deg, #101b32, #233b60);
@@ -421,6 +421,8 @@ section {
 .step {
   text-align: center;
   padding: 25px;
+  background: var(--light);
+  border-radius: 10px;
 }
 
 .step-number {
@@ -503,9 +505,16 @@ footer a:hover {
   color: #aeb9c9;
 }
 
-/* RESPONSIVE */
+/* ACCESSIBILITÉ ET MOBILE */
 
-@media(max-width: 800px) {
+@media (max-width: 950px) {
+  .nav-links {
+    gap: 12px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 800px) {
   .menu-toggle {
     display: block;
   }
@@ -521,6 +530,7 @@ footer a:hover {
     align-items: stretch;
     padding: 20px 6%;
     gap: 0;
+    box-shadow: 0 8px 15px #0003;
   }
 
   .nav-links.active {
@@ -530,6 +540,10 @@ footer a:hover {
   .nav-links li {
     padding: 13px 0;
     border-bottom: 1px solid #ffffff15;
+  }
+
+  .nav-links a {
+    display: block;
   }
 
   .intro-grid,
@@ -555,9 +569,13 @@ footer a:hover {
   .price-card {
     padding: 28px 20px;
   }
+
+  .logo {
+    font-size: 18px;
+  }
 }
 
-@media(prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) {
   *,
   *::before,
   *::after {
@@ -591,9 +609,11 @@ footer a:hover {
       <li><a href="#accueil">Accueil</a></li>
       <li><a href="#adhesion">Devenir membre</a></li>
       <li><a href="academy/">Academy</a></li>
-      <li><a href="#emploi">Emploi</a></li>
-      <li><a href="#entrepreneurs">Entrepreneurs</a></li>
-      <li><a href="#ressources">Ressources</a></li>
+      <li><a href="emploi/">Emploi</a></li>
+      <li><a href="entrepreneurs/">Entrepreneurs</a></li>
+      <li><a href="ressources/">Ressources</a></li>
+      <li><a href="innovation/">Innovation</a></li>
+      <li><a href="communaute/">Communauté</a></li>
     </ul>
 
   </div>
@@ -622,7 +642,6 @@ footer a:hover {
     </p>
 
     <div class="buttons">
-
       <a href="#adhesion" class="btn btn-gold">
         Découvrir l'adhésion
       </a>
@@ -630,7 +649,6 @@ footer a:hover {
       <a href="academy/" class="btn btn-outline">
         Explorer l'Academy
       </a>
-
     </div>
 
   </div>
@@ -690,7 +708,7 @@ footer a:hover {
       <div class="gold-line"></div>
       <p>
         Découvrez les avantages de l'adhésion annuelle
- et les contenus qui seront progressivement proposés
+        et les contenus qui seront progressivement proposés
         aux membres de la plateforme.
       </p>
     </div>
@@ -891,9 +909,14 @@ footer a:hover {
       Aucune offre ni aucun recrutement ne sont garantis.
     </p>
 
+    <div class="buttons" style="margin-top:25px;">
+      <a href="emploi/" class="btn btn-gold">
+        Découvrir l'espace Emploi
+      </a>
+    </div>
+
   </div>
 </section>
-
 <!-- ENTREPRENEURS -->
 
 <section id="entrepreneurs">
@@ -941,10 +964,16 @@ footer a:hover {
       </article>
 
     </div>
-  </div>
-</section>
 
-<!-- RESSOURCES -->
+    <div class="buttons" style="margin-top:30px;">
+      <a href="entrepreneurs/" class="btn btn-gold">
+        Découvrir l'espace Entrepreneurs
+      </a>
+    </div>
+
+  </div>
+  </section>
+  <!-- RESSOURCES -->
 
 <section class="membership" id="ressources">
   <div class="container">
@@ -993,9 +1022,142 @@ footer a:hover {
 
     </div>
 
+    <div class="buttons" style="margin-top:30px;">
+      <a href="ressources/" class="btn btn-gold">
+        Explorer les ressources
+      </a>
+    </div>
+
     <p class="note" style="text-align:center;">
       Les ressources accessibles au public seront clairement
       distinguées des contenus réservés aux membres.
+    </p>
+
+  </div>
+</section>
+
+<!-- INNOVATION -->
+
+<section id="innovation">
+  <div class="container">
+
+    <div class="section-title">
+      <h2>Innovation & Créativité</h2>
+      <div class="gold-line"></div>
+      <p>
+        Un espace pour transformer les idées en projets,
+        explorer les possibilités du numérique et encourager
+        la créativité au service de solutions utiles.
+      </p>
+    </div>
+
+    <div class="cards">
+
+      <article class="card">
+        <div class="icon">💡</div>
+        <h3>Faire émerger des idées</h3>
+        <p>
+          Apprenez à observer les besoins, identifier
+          les problèmes et imaginer des solutions
+          adaptées à votre environnement.
+        </p>
+      </article>
+
+      <article class="card">
+        <div class="icon">🛠️</div>
+        <h3>Construire des projets</h3>
+        <p>
+          Découvrez les bases de la conception,
+          de la planification et du prototypage
+          de projets numériques.
+        </p>
+      </article>
+
+      <article class="card">
+        <div class="icon">🌍</div>
+        <h3>Créer un impact utile</h3>
+        <p>
+          Explorez des approches créatives pour
+          développer des initiatives répondant
+          aux besoins des communautés.
+        </p>
+      </article>
+
+    </div>
+
+    <div class="buttons" style="margin-top:30px;">
+      <a href="innovation/" class="btn btn-gold">
+        Découvrir l'espace Innovation
+      </a>
+    </div>
+
+    <p class="note" style="text-align:center;">
+      Les activités et programmes de cet espace seront
+      publiés progressivement.
+    </p>
+
+  </div>
+</section>
+
+<!-- COMMUNAUTÉ -->
+
+<section class="membership" id="communaute">
+  <div class="container">
+
+    <div class="section-title">
+      <h2>La Communauté SIKA STUDIO PRO</h2>
+      <div class="gold-line"></div>
+      <p>
+        Un environnement fondé sur le partage des connaissances,
+        l'entraide, la collaboration et le développement
+        des compétences.
+      </p>
+    </div>
+
+    <div class="cards">
+
+      <article class="card">
+        <div class="icon">🤝</div>
+        <h3>Entraide</h3>
+        <p>
+          Encourager le partage d'expériences,
+          les conseils utiles et l'apprentissage
+          entre les participants.
+        </p>
+      </article>
+
+      <article class="card">
+        <div class="icon">📖</div>
+        <h3>Apprentissage collectif</h3>
+        <p>
+          Favoriser la découverte, la curiosité
+          et la progression à travers des
+          activités éducatives.
+        </p>
+      </article>
+
+      <article class="card">
+        <div class="icon">🌱</div>
+        <h3>Collaboration</h3>
+        <p>
+          Encourager les initiatives, les échanges
+          professionnels et la réalisation
+          de projets communs.
+        </p>
+      </article>
+
+    </div>
+
+    <div class="buttons" style="margin-top:30px;">
+      <a href="communaute/" class="btn btn-gold">
+        Découvrir la communauté
+      </a>
+    </div>
+
+    <p class="note" style="text-align:center;">
+      Les fonctionnalités communautaires seront disponibles
+      progressivement. Cette page ne constitue pas encore
+      un espace privé de discussion.
     </p>
 
   </div>
@@ -1010,12 +1172,183 @@ footer a:hover {
       <h2>Comment rejoindre SIKA STUDIO PRO ?</h2>
       <div class="gold-line"></div>
       <p>
-        L'adhésion est conçue pour suivre un processus
-        simple, transparent et sécurisé.
+        L'adhésion annuelle est conçue pour suivre
+        un processus simple, transparent et sécurisé.
       </p>
     </div>
 
     <div class="steps">
 
       <div class="step">
-        <div class="step-
+        <div class="step-number">1</div>
+        <h3>Découvrir la plateforme</h3>
+        <p>
+          Explorez librement les espaces, les formations,
+          les ressources publiques et les opportunités
+          proposées sur SIKA STUDIO PRO.
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">2</div>
+        <h3>Comprendre l'adhésion</h3>
+        <p>
+          Prenez connaissance du montant de 2 000 FCFA,
+          de la durée de 12 mois et des avantages
+          réservés aux membres.
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">3</div>
+        <h3>Adhérer lorsque le service sera prêt</h3>
+        <p>
+          Les modalités d'inscription, de paiement
+          et d'activation seront communiquées lorsque
+          le dispositif sécurisé sera opérationnel.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="notice" style="max-width:800px;margin:35px auto 0;">
+      <strong>Transparence :</strong>
+      aucune inscription payante ni aucun paiement
+      ne sont actuellement effectués depuis cette page.
+      N'envoyez pas d'informations bancaires ou personnelles
+      dans un formulaire non sécurisé.
+    </div>
+
+  </div>
+</section>
+
+<!-- APPEL À L'ACTION -->
+
+<section class="cta">
+  <div class="container">
+
+    <h2>Votre évolution commence par une décision.</h2>
+
+    <p>
+      Apprenez de nouvelles compétences, développez vos idées
+      et préparez vos prochaines étapes avec SIKA STUDIO PRO.
+      Explorez les espaces disponibles et avancez à votre rythme.
+    </p>
+
+    <div class="buttons">
+      <a href="academy/" class="btn btn-gold">
+        Commencer à apprendre
+      </a>
+
+      <a href="ressources/" class="btn btn-outline" style="border-color:var(--navy);color:var(--navy);">
+        Explorer les ressources
+      </a>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<!-- PIED DE PAGE -->
+
+<footer>
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div>
+        <h3>SIKA STUDIO PRO</h3>
+
+        <p>
+          Apprendre. Entreprendre. Innover. Évoluer.
+        </p>
+
+        <p style="margin-top:12px;">
+          Une plateforme en développement dédiée
+          aux compétences, à l'entrepreneuriat,
+          à l'innovation et aux opportunités
+          professionnelles au Bénin et en Afrique francophone.
+        </p>
+      </div>
+
+      <div>
+        <h4>Explorer</h4>
+
+        <a href="academy/">Academy</a>
+        <a href="emploi/">Emploi</a>
+        <a href="entrepreneurs/">Entrepreneurs</a>
+        <a href="ressources/">Ressources</a>
+      </div>
+
+      <div>
+        <h4>Découvrir</h4>
+
+        <a href="innovation/">Innovation</a>
+        <a href="communaute/">Communauté</a>
+        <a href="#adhesion">Adhésion</a>
+        <a href="#inscription">Fonctionnement</a>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      © <span id="currentYear">2026</span>
+      SIKA STUDIO PRO. Tous droits réservés.
+      <br>
+      Apprendre. Entreprendre. Innover. Évoluer.
+    </div>
+
+  </div>
+</footer>
+
+<!-- MENU MOBILE ET ANNÉE AUTOMATIQUE -->
+
+<script>
+(function () {
+  const menuToggle = document.getElementById("menuToggle");
+  const navLinks = document.getElementById("navLinks");
+
+  if (menuToggle && navLinks) {
+
+    menuToggle.addEventListener("click", function () {
+      const isOpen = navLinks.classList.toggle("active");
+
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Fermer le menu" : "Ouvrir le menu"
+      );
+
+      menuToggle.textContent = isOpen ? "×" : "☰";
+    });
+
+    navLinks.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        navLinks.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Ouvrir le menu");
+        menuToggle.textContent = "☰";
+      });
+    });
+
+    window.addEventListener("resize", function () {
+      if (window.innerWidth > 800) {
+        navLinks.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Ouvrir le menu");
+        menuToggle.textContent = "☰";
+      }
+    });
+  }
+
+  const yearElement = document.getElementById("currentYear");
+
+  if (yearElement) {
+    yearElement.textContent = new Date().getFullYear();
+  }
+})();
+</script>
+
+</body>
+</html>
